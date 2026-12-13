@@ -35,11 +35,11 @@ The interactive Tableau dashboard features admissions by medical condition, mont
 
 **Dashboard — upper section**
 
-![Dashboard showing admissions by medical condition, monthly trend, and average length of stay](images/hospital_dashboard_top.png)
+![Dashboard upper section](images/hospital_dashboard_bottom.png)
 
 **Dashboard — lower section**
 
-![Dashboard showing average billing by medical condition and admissions by admission type](images/hospital_dashboard_bottom.png)
+![Dashboard lower section](images/hospital_dashboard_top.png)
 
 ## Key Findings
 
